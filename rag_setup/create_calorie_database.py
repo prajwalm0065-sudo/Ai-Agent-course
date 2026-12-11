@@ -34,6 +34,7 @@ This is a {row['FoodCategory'].lower()} food item that provides {cals} calories 
 
         documents.append(document_text)
 
+
     # Write all documents to the output file
     with open(output_path, 'w', encoding='utf-8') as f:
         for i, doc in enumerate(documents):
